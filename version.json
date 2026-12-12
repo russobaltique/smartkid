@@ -1,7 +1,7 @@
 {
-  "versionCode": 90,
-  "versionName": "1.0.88",
-  "downloadUrl": "https://github.com/russobaltique/smartkid/releases/download/v1.0.88/app-release.apk",
+  "versionCode": 91,
+  "versionName": "1.0.89",
+  "downloadUrl": "https://github.com/russobaltique/smartkid/releases/download/v1.0.89/app-release.apk",
   "changelog": "Добавлено автообновление",
   "mandatory": false
 }
